@@ -5,10 +5,11 @@
 
 import UIKit
 
-/// 按 UIWindowScene 查找业务窗口和当前实际展示控制器的统一工具。
+/// 查找业务窗口和当前实际展示控制器的统一工具。
 ///
 /// 悬浮球使用独立调试窗口，不能依赖全局 keyWindow，否则多 Scene 环境下可能跳转到
-/// 另一个场景。所有查找都会排除 `BODebugPassthroughWindow`，并优先使用指定场景的业务窗口。
+/// 另一个场景。Scene App 会优先使用指定场景的业务窗口；旧 AppDelegate App 则回退到
+/// AppDelegate 持有的主窗口。
 @MainActor
 enum BODebugViewControllerResolver {
 
@@ -20,7 +21,7 @@ enum BODebugViewControllerResolver {
         return topViewController(from: rootViewController)
     }
 
-    /// 从前台活跃场景中选择当前业务控制器，供没有明确 Scene 上下文的泄漏通知使用。
+    /// 从前台活跃场景或旧 AppDelegate 主窗口中选择当前业务控制器，供没有明确上下文的场景使用。
     static func topBusinessViewControllerInForeground() -> UIViewController? {
         let activeScenes = UIApplication.shared.connectedScenes
             .compactMap { $0 as? UIWindowScene }
@@ -41,7 +42,25 @@ enum BODebugViewControllerResolver {
                 return viewController
             }
         }
+
+        if let legacyRootViewController = legacyBusinessWindow()?.rootViewController {
+            return topViewController(from: legacyRootViewController)
+        }
+
         return nil
+    }
+
+    /// 旧 AppDelegate 生命周期中的业务主窗口。
+    static func legacyBusinessWindow() -> UIWindow? {
+        guard let window = UIApplication.shared.delegate?.window ?? nil,
+              !(window is BODebugPassthroughWindow),
+              window.rootViewController != nil,
+              !window.isHidden,
+              window.alpha > 0 else {
+            return nil
+        }
+
+        return window
     }
 
     /// 在指定 Scene 中选择业务窗口，排除悬浮球自己的调试窗口。

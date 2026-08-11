@@ -239,15 +239,19 @@ final class BODebugBubbleView: UIView {
         UIImpactFeedbackGenerator(style: .light).impactOccurred()
         playTapFeedbackAnimation()
 
-        // 严格使用悬浮球所属 Scene 查找业务控制器，避免多窗口时跳转到其他页面。
-        guard
-            let windowScene = window?.windowScene,
-            let topViewController = BODebugViewControllerResolver.topBusinessViewController(
+        // Scene App 使用悬浮球所属 Scene 查找；旧 AppDelegate App 没有 windowScene，
+        // 回退到 AppDelegate 主窗口。
+        let topViewController: UIViewController?
+        if let windowScene = window?.windowScene {
+            topViewController = BODebugViewControllerResolver.topBusinessViewController(
                 in: windowScene
             )
-        else {
-            return
+        } else {
+            topViewController = BODebugViewControllerResolver
+                .topBusinessViewControllerInForeground()
         }
+
+        guard let topViewController else { return }
 
         if let onTap {
             // 调用方自定义行为：由其决定 push 或 present。

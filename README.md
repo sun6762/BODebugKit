@@ -53,8 +53,36 @@ func scene(_ scene: UIScene,
 }
 ```
 
-仅使用 `AppDelegate` 时，可在启动完成后调用 `BODebugBubble.shared.show()`，
-它会自动选取前台活跃的窗口场景。
+仅使用 `AppDelegate`、没有 `SceneDelegate` 时，可在业务窗口创建并显示后调用
+`BODebugBubble.shared.show()`；它会优先选取前台活跃的窗口场景，找不到 Scene 时自动回退到
+`AppDelegate.window`：
+
+```swift
+#if canImport(BODebugKit)
+import BODebugKit
+#endif
+
+@main
+final class AppDelegate: UIResponder, UIApplicationDelegate {
+    var window: UIWindow?
+
+    func application(
+        _ application: UIApplication,
+        didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
+    ) -> Bool {
+        let window = UIWindow(frame: UIScreen.main.bounds)
+        window.rootViewController = UINavigationController(rootViewController: HomeViewController())
+        window.makeKeyAndVisible()
+        self.window = window
+
+        #if canImport(BODebugKit)
+        BODebugBubble.shared.show()
+        #endif
+
+        return true
+    }
+}
+```
 
 ## 性能悬浮球
 
@@ -63,7 +91,7 @@ func scene(_ scene: UIScene,
 | 接口 | 说明 |
 |------|------|
 | `BODebugBubble.shared.show(in:)` | 在指定 `UIWindowScene` 中显示悬浮球 |
-| `BODebugBubble.shared.show()` | 自动选取前台活跃场景显示 |
+| `BODebugBubble.shared.show()` | 自动选取前台活跃场景；旧 AppDelegate 生命周期下回退到主窗口显示 |
 | `BODebugBubble.shared.hide(in:)` | 只隐藏并释放指定 Scene 的悬浮球 |
 | `BODebugBubble.shared.hide()` | 隐藏并释放所有 Scene 的悬浮球与采样资源 |
 | `BODebugBubble.shared.isVisible` | 查询是否有任意 Scene 正在显示悬浮球 |

@@ -61,3 +61,6 @@ import BODebugKit
 BODebugBubble.shared.show(in: windowScene)
 #endif
 ```
+
+本示例工程使用 Scene 生命周期；如果宿主 App 只有 `AppDelegate`、没有 `SceneDelegate`，请在业务
+`window` 创建并 `makeKeyAndVisible()` 后调用无参 `BODebugBubble.shared.show()`。

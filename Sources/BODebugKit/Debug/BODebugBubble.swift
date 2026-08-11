@@ -23,6 +23,9 @@ public final class BODebugBubble {
     /// 全局共享入口。
     public static let shared = BODebugBubble()
 
+    /// 旧 AppDelegate 生命周期下没有 UIWindowScene，用固定标识管理唯一悬浮球窗口。
+    private static let legacyContextIdentifier = "BODebugKit.LegacyAppDelegateWindow"
+
     /// 单个 UIWindowScene 对应的悬浮球窗口和视图。
     private struct BubbleContext {
         let window: BODebugPassthroughWindow
@@ -88,29 +91,22 @@ public final class BODebugBubble {
             return
         }
 
-        let hostViewController = UIViewController()
-        hostViewController.view.backgroundColor = .clear
-
-        let bubble = BODebugBubbleView()
-        bubble.onTap = onTap
-        hostViewController.view.addSubview(bubble)
-
         let window = BODebugPassthroughWindow(windowScene: windowScene)
-        window.rootViewController = hostViewController
-        // 浮于业务窗口之上；使用比常规告警略低的层级，避免遮挡系统弹窗。
-        window.windowLevel = .alert - 1
-        window.backgroundColor = .clear
-        window.isHidden = false
-        contexts[sceneIdentifier] = BubbleContext(window: window, bubbleView: bubble)
+        contexts[sceneIdentifier] = makeContext(for: window)
     }
 
     /// 在当前活跃的前台窗口场景中显示悬浮球。
     ///
-    /// 便捷入口，自动选取处于前台的 `UIWindowScene`；找不到时不做任何事。
+    /// 便捷入口会优先自动选取处于前台的 `UIWindowScene`；如果宿主 App 使用旧版
+    /// AppDelegate 生命周期且没有 Scene，则回退到 AppDelegate 持有的主窗口。
     /// 需要精确指定场景时请使用 `show(in:)`。
     public func show() {
-        guard let windowScene = Self.activeWindowScene() else { return }
-        show(in: windowScene)
+        if let windowScene = Self.activeWindowScene() {
+            show(in: windowScene)
+            return
+        }
+
+        showInLegacyApplicationWindow()
     }
 
     /// 隐藏并销毁所有 Scene 中的悬浮球窗口，释放相关采样资源。
@@ -134,6 +130,42 @@ public final class BODebugBubble {
 
         context.window.isHidden = true
         context.window.rootViewController = nil
+    }
+
+    /// 在未启用 UIScene 的旧 AppDelegate 生命周期中显示悬浮球。
+    private func showInLegacyApplicationWindow() {
+        guard let businessWindow = BODebugViewControllerResolver.legacyBusinessWindow() else {
+            return
+        }
+
+        BOLeakAlertPresenter.shared.startObserving()
+
+        if let context = contexts[Self.legacyContextIdentifier] {
+            context.window.isHidden = false
+            return
+        }
+
+        let window = BODebugPassthroughWindow(frame: businessWindow.bounds)
+        window.screen = businessWindow.screen
+        contexts[Self.legacyContextIdentifier] = makeContext(for: window)
+    }
+
+    /// 创建并配置承载悬浮球的调试窗口上下文。
+    private func makeContext(for window: BODebugPassthroughWindow) -> BubbleContext {
+        let hostViewController = UIViewController()
+        hostViewController.view.backgroundColor = .clear
+
+        let bubble = BODebugBubbleView()
+        bubble.onTap = onTap
+        hostViewController.view.addSubview(bubble)
+
+        window.rootViewController = hostViewController
+        // 浮于业务窗口之上；使用比常规告警略低的层级，避免遮挡系统弹窗。
+        window.windowLevel = .alert - 1
+        window.backgroundColor = .clear
+        window.isHidden = false
+
+        return BubbleContext(window: window, bubbleView: bubble)
     }
 
     /// 查找当前处于前台活跃状态的窗口场景。
