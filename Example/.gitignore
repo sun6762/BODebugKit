@@ -1,0 +1,10 @@
+# CocoaPods 生成目录可通过 `pod install` 恢复。
+Pods/
+
+# Xcode 用户本地状态。
+xcuserdata/
+*.xcuserstate
+
+# 本地构建产物。
+DerivedData/
+build/

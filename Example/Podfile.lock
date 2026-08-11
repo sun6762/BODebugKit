@@ -1,0 +1,16 @@
+PODS:
+  - BODebugKit/Debug (0.1.0)
+
+DEPENDENCIES:
+  - BODebugKit/Debug (from `..`)
+
+EXTERNAL SOURCES:
+  BODebugKit:
+    :path: ".."
+
+SPEC CHECKSUMS:
+  BODebugKit: 117bf7b5f592f3fd382459958297b4b2a2034bfa
+
+PODFILE CHECKSUM: 5b07e19926dc8eee8c5b896c25a61ed8a0983a3d
+
+COCOAPODS: 1.17.0

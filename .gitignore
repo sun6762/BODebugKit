@@ -1,0 +1,11 @@
+# macOS local metadata
+.DS_Store
+
+# Xcode user state and build artifacts
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# CocoaPods generated dependencies can be restored with `pod install`.
+Pods/

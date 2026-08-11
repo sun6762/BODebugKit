@@ -1,0 +1,13 @@
+platform :ios, '13.0'
+
+target 'BODebugKitExample' do
+  use_frameworks! :linkage => :static
+
+  # 直接引用上一级目录中的本地 BODebugKit，并且只在 Debug 配置中集成。
+  pod 'BODebugKit/Debug', :path => '..', :configurations => ['Debug']
+
+  # 单元测试通过 @testable import 验证 Pod 内部的纯计算与队列逻辑。
+  target 'BODebugKitExampleTests' do
+    inherit! :search_paths
+  end
+end

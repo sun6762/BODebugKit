@@ -1,0 +1,532 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		12267688AFF9FC9D06D182C2 /* Pods_BODebugKitExampleTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE762366822F17FCE2CB7C72 /* Pods_BODebugKitExampleTests.framework */; };
+		1DE436F5934F50469FFBC0E6 /* Pods_BODebugKitExample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0244671F85B19F32645415EF /* Pods_BODebugKitExample.framework */; };
+		204109309A39B9D02144C75F /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C234DC3D2171F493812039A9 /* HomeViewController.swift */; };
+		2B34A4159146C5AB8FFFF55B /* BLeakyViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF9B81A677E3C1A22BDF8C79 /* BLeakyViewController.swift */; };
+		80792B26CC7C5DBB892FB03A /* BOLeakEventQueueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581FC92FC8B96396C9B72DB0 /* BOLeakEventQueueTests.swift */; };
+		80CC22AC2D6308BABB375F92 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 197786A9ED422B4ABB1C9A8F /* LaunchScreen.storyboard */; };
+		955618B49C27DF14ADE1D1F6 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA61824EC9EFCBEBD9D4B8CE /* SceneDelegate.swift */; };
+		E30DAEB5D957C8252A11EDC5 /* BOFramePerformanceAccumulatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88D124CA77AA5446C2A55C3B /* BOFramePerformanceAccumulatorTests.swift */; };
+		EBA59FDFBE7B3DEAFB3B9FAE /* BODebugMenuPresentationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC567616DE783668B4633F3A /* BODebugMenuPresentationTests.swift */; };
+		FC6B830ED35F32E0E6A5C3FF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DDAEF0388A959F70765E374 /* AppDelegate.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		61AFC504C0ABD78B8327F4C4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6907C245E6097D66E920E9AA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EACECFD06A735711CEEB12AA;
+			remoteInfo = BODebugKitExample;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0244671F85B19F32645415EF /* Pods_BODebugKitExample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BODebugKitExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		197786A9ED422B4ABB1C9A8F /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		581FC92FC8B96396C9B72DB0 /* BOLeakEventQueueTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BOLeakEventQueueTests.swift; sourceTree = "<group>"; };
+		70EF7F782388F15E2C7D00B6 /* BODebugKitExampleTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BODebugKitExampleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DDAEF0388A959F70765E374 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		88D124CA77AA5446C2A55C3B /* BOFramePerformanceAccumulatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BOFramePerformanceAccumulatorTests.swift; sourceTree = "<group>"; };
+		9D340BDAD61621D524F72EAC /* Pods-BODebugKitExampleTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BODebugKitExampleTests.release.xcconfig"; path = "Target Support Files/Pods-BODebugKitExampleTests/Pods-BODebugKitExampleTests.release.xcconfig"; sourceTree = "<group>"; };
+		B933ECE9CF6A60A3045019A4 /* Pods-BODebugKitExampleTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BODebugKitExampleTests.debug.xcconfig"; path = "Target Support Files/Pods-BODebugKitExampleTests/Pods-BODebugKitExampleTests.debug.xcconfig"; sourceTree = "<group>"; };
+		BA61824EC9EFCBEBD9D4B8CE /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		C234DC3D2171F493812039A9 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		CC0C5886B914A96038D2AD2F /* BODebugKitExample.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BODebugKitExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE762366822F17FCE2CB7C72 /* Pods_BODebugKitExampleTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BODebugKitExampleTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF9B81A677E3C1A22BDF8C79 /* BLeakyViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLeakyViewController.swift; sourceTree = "<group>"; };
+		DC13068B2E00E662B1A712CF /* Pods-BODebugKitExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BODebugKitExample.release.xcconfig"; path = "Target Support Files/Pods-BODebugKitExample/Pods-BODebugKitExample.release.xcconfig"; sourceTree = "<group>"; };
+		DC567616DE783668B4633F3A /* BODebugMenuPresentationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BODebugMenuPresentationTests.swift; sourceTree = "<group>"; };
+		F7899565841A768A855E242B /* Pods-BODebugKitExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BODebugKitExample.debug.xcconfig"; path = "Target Support Files/Pods-BODebugKitExample/Pods-BODebugKitExample.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		81930C4F4F16183284C56215 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1DE436F5934F50469FFBC0E6 /* Pods_BODebugKitExample.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8D2AA042B3A509841515B87 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				12267688AFF9FC9D06D182C2 /* Pods_BODebugKitExampleTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		012C64BF82108EF3281CDDB5 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				F7899565841A768A855E242B /* Pods-BODebugKitExample.debug.xcconfig */,
+				DC13068B2E00E662B1A712CF /* Pods-BODebugKitExample.release.xcconfig */,
+				B933ECE9CF6A60A3045019A4 /* Pods-BODebugKitExampleTests.debug.xcconfig */,
+				9D340BDAD61621D524F72EAC /* Pods-BODebugKitExampleTests.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		0CCBED28613A0D25C2546674 /* BODebugKitExampleTests */ = {
+			isa = PBXGroup;
+			children = (
+				DC567616DE783668B4633F3A /* BODebugMenuPresentationTests.swift */,
+				88D124CA77AA5446C2A55C3B /* BOFramePerformanceAccumulatorTests.swift */,
+				581FC92FC8B96396C9B72DB0 /* BOLeakEventQueueTests.swift */,
+			);
+			path = BODebugKitExampleTests;
+			sourceTree = "<group>";
+		};
+		2CBC15AE45BA7028F1F41576 /* BODebugKitExample */ = {
+			isa = PBXGroup;
+			children = (
+				7DDAEF0388A959F70765E374 /* AppDelegate.swift */,
+				CF9B81A677E3C1A22BDF8C79 /* BLeakyViewController.swift */,
+				C234DC3D2171F493812039A9 /* HomeViewController.swift */,
+				197786A9ED422B4ABB1C9A8F /* LaunchScreen.storyboard */,
+				BA61824EC9EFCBEBD9D4B8CE /* SceneDelegate.swift */,
+			);
+			path = BODebugKitExample;
+			sourceTree = "<group>";
+		};
+		A632D5371C535937CB0E2FF8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0244671F85B19F32645415EF /* Pods_BODebugKitExample.framework */,
+				CE762366822F17FCE2CB7C72 /* Pods_BODebugKitExampleTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B22445EA013FAE16374E6587 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CC0C5886B914A96038D2AD2F /* BODebugKitExample.app */,
+				70EF7F782388F15E2C7D00B6 /* BODebugKitExampleTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C8B1BC36289EF418E15AF9BB = {
+			isa = PBXGroup;
+			children = (
+				2CBC15AE45BA7028F1F41576 /* BODebugKitExample */,
+				0CCBED28613A0D25C2546674 /* BODebugKitExampleTests */,
+				B22445EA013FAE16374E6587 /* Products */,
+				012C64BF82108EF3281CDDB5 /* Pods */,
+				A632D5371C535937CB0E2FF8 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D559B873E385EB8BAF30060C /* BODebugKitExampleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 195F390A7E97058C6BACF432 /* Build configuration list for PBXNativeTarget "BODebugKitExampleTests" */;
+			buildPhases = (
+				9E648C1BF5AFF149BF7E1E82 /* [CP] Check Pods Manifest.lock */,
+				77869A9B3599D1B28B2F0859 /* Sources */,
+				D8D2AA042B3A509841515B87 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3EF39A47D5BE0067D5B1CA3F /* PBXTargetDependency */,
+			);
+			name = BODebugKitExampleTests;
+			productName = BODebugKitExampleTests;
+			productReference = 70EF7F782388F15E2C7D00B6 /* BODebugKitExampleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EACECFD06A735711CEEB12AA /* BODebugKitExample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1DE72F605AA166B5AE070ED /* Build configuration list for PBXNativeTarget "BODebugKitExample" */;
+			buildPhases = (
+				25B9448CD9A5E13455A26167 /* [CP] Check Pods Manifest.lock */,
+				0BEF7C54960D226CEE4D675E /* Sources */,
+				25696D32E18698B1B10ACBA1 /* Resources */,
+				81930C4F4F16183284C56215 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BODebugKitExample;
+			productName = BODebugKitExample;
+			productReference = CC0C5886B914A96038D2AD2F /* BODebugKitExample.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6907C245E6097D66E920E9AA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					EACECFD06A735711CEEB12AA = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 4FC0942860BAEDC5511FE6F4 /* Build configuration list for PBXProject "BODebugKitExample" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C8B1BC36289EF418E15AF9BB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B22445EA013FAE16374E6587 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EACECFD06A735711CEEB12AA /* BODebugKitExample */,
+				D559B873E385EB8BAF30060C /* BODebugKitExampleTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		25696D32E18698B1B10ACBA1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80CC22AC2D6308BABB375F92 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		25B9448CD9A5E13455A26167 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-BODebugKitExample-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		9E648C1BF5AFF149BF7E1E82 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-BODebugKitExampleTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0BEF7C54960D226CEE4D675E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC6B830ED35F32E0E6A5C3FF /* AppDelegate.swift in Sources */,
+				2B34A4159146C5AB8FFFF55B /* BLeakyViewController.swift in Sources */,
+				204109309A39B9D02144C75F /* HomeViewController.swift in Sources */,
+				955618B49C27DF14ADE1D1F6 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		77869A9B3599D1B28B2F0859 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBA59FDFBE7B3DEAFB3B9FAE /* BODebugMenuPresentationTests.swift in Sources */,
+				E30DAEB5D957C8252A11EDC5 /* BOFramePerformanceAccumulatorTests.swift in Sources */,
+				80792B26CC7C5DBB892FB03A /* BOLeakEventQueueTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3EF39A47D5BE0067D5B1CA3F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EACECFD06A735711CEEB12AA /* BODebugKitExample */;
+			targetProxy = 61AFC504C0ABD78B8327F4C4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0FF7BF1F546992F649A49437 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8771A34F7625437DE5E522BA /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DC13068B2E00E662B1A712CF /* Pods-BODebugKitExample.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = BODebugKitExample/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BODebugKitExample;
+				PRODUCT_NAME = BODebugKitExample;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A004F27FB80524E9016DD7F6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BA19F9AEBB09A30DFE55BE89 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F7899565841A768A855E242B /* Pods-BODebugKitExample.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = BODebugKitExample/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BODebugKitExample;
+				PRODUCT_NAME = BODebugKitExample;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D692E2A9D18C97809CE896A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9D340BDAD61621D524F72EAC /* Pods-BODebugKitExampleTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BODebugKitExampleTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BODebugKitExample.app/BODebugKitExample";
+			};
+			name = Release;
+		};
+		F651BB800549A58CABC20981 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B933ECE9CF6A60A3045019A4 /* Pods-BODebugKitExampleTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BODebugKitExampleTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BODebugKitExample.app/BODebugKitExample";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		195F390A7E97058C6BACF432 /* Build configuration list for PBXNativeTarget "BODebugKitExampleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F651BB800549A58CABC20981 /* Debug */,
+				D692E2A9D18C97809CE896A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4FC0942860BAEDC5511FE6F4 /* Build configuration list for PBXProject "BODebugKitExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A004F27FB80524E9016DD7F6 /* Debug */,
+				0FF7BF1F546992F649A49437 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B1DE72F605AA166B5AE070ED /* Build configuration list for PBXNativeTarget "BODebugKitExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA19F9AEBB09A30DFE55BE89 /* Debug */,
+				8771A34F7625437DE5E522BA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6907C245E6097D66E920E9AA /* Project object */;
+}

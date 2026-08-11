@@ -1,0 +1,63 @@
+name: BODebugKitExample
+
+options:
+  bundleIdPrefix: com.example
+  createIntermediateGroups: true
+  deploymentTarget:
+    iOS: "13.0"
+  xcodeVersion: "15.0"
+
+configs:
+  Debug: debug
+  Release: release
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+
+targets:
+  BODebugKitExample:
+    type: application
+    platform: iOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: BODebugKitExample
+        excludes:
+          - Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.BODebugKitExample
+        PRODUCT_NAME: BODebugKitExample
+        INFOPLIST_FILE: BODebugKitExample/Info.plist
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_STYLE: Automatic
+        CURRENT_PROJECT_VERSION: "1"
+        MARKETING_VERSION: "1.0"
+
+  BODebugKitExampleTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: BODebugKitExampleTests
+    dependencies:
+      - target: BODebugKitExample
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.BODebugKitExampleTests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  BODebugKitExample:
+    build:
+      targets:
+        BODebugKitExample: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      gatherCoverageData: true
+      targets:
+        - name: BODebugKitExampleTests
+    archive:
+      config: Release
