@@ -1,5 +1,5 @@
 PODS:
-  - BODebugKit/Debug (0.1.0)
+  - BODebugKit/Debug (0.1.1)
 
 DEPENDENCIES:
   - BODebugKit/Debug (from `..`)
@@ -9,7 +9,7 @@ EXTERNAL SOURCES:
     :path: ".."
 
 SPEC CHECKSUMS:
-  BODebugKit: 117bf7b5f592f3fd382459958297b4b2a2034bfa
+  BODebugKit: 2d903d802ffd49600d67122feead056427537a17
 
 PODFILE CHECKSUM: 5b07e19926dc8eee8c5b896c25a61ed8a0983a3d
 
